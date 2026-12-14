@@ -1,5 +1,7 @@
 # Xperience by Kentico: KentiCopilot lab
 
+⚠️ This repository is archived. You can now visit Kentico's [official guides for KentiCopilot](https://docs.kentico.com/x/kenticocopilot_guides).
+
 ## Initial KentiCopilot Setup
 
 1. [Install Docs MCP server](https://docs.kentico.com/documentation/developers-and-admins/installation/mcp-server#install-the-mcp-server)
